@@ -1,6 +1,6 @@
 # Tharusha Nuwansara
 
-**Founder of [Zip Solutions](https://zipsolutions.lk/) · Creator of [Faultless AI](https://faultlessai.whop.site/) · Associate in Design Research & Product at CodeGen International**
+**Founder of [Zip Solutions](https://zipsolutions.co/) · Creator of [Faultless AI](https://faultlessai.whop.site/) · Associate in Design Research & Product at CodeGen International**
 
 Colombo, Sri Lanka · Official Profile & Biography: **[nuwansaratharusha.github.io](https://nuwansaratharusha.github.io/)**
 
@@ -10,7 +10,7 @@ Colombo, Sri Lanka · Official Profile & Biography: **[nuwansaratharusha.github.
 
 - **[faultless-guardrails](https://github.com/nuwansaratharusha/faultless-guardrails)** *(MIT, Python 3.11+ stdlib only)* — Zero-dependency reliability primitives for AI agents and webhooks: SQLite WAL `BEGIN IMMEDIATE` cent/token hard caps, TCP-AIMD `HTTP 429` concurrency control, cron leases, and dual-key HMAC nonce replay protection.
 - **[Faultless AI](https://faultlessai.whop.site/)** — 40+ verified engineering dispatches & runnable Cost-Firewall Gateway (`faultless_gateway.py` + live `/admin` UI). Try the **[Live `$420/hr → $2.00` Cost-Firewall Simulator](https://nuwansaratharusha.github.io/kofi-devto-autopilot/playground.html)**.
-- **[Zip Solutions](https://zipsolutions.lk/)** — Digital product, SaaS, and applied AI studio shipping full-stack web, mobile, POS, and automation platforms (*Mamma Rosa & Rosa AI Concierge*, *Zolara System*, *ZIP Flow*, *ShiftLedger*, *Buff Salon*, *Arc*).
+- **[Zip Solutions](https://zipsolutions.co/)** — Digital product, SaaS, and applied AI studio shipping full-stack web, mobile, POS, and automation platforms (*Mamma Rosa & Rosa AI Concierge*, *Zolara System*, *ZIP Flow*, *ShiftLedger*, *Buff Salon*, *Arc*).
 
 ---
 
@@ -27,4 +27,4 @@ Colombo, Sri Lanka · Official Profile & Biography: **[nuwansaratharusha.github.
 
 ### Verified Links
 
-[Official Entity Home](https://nuwansaratharusha.github.io/) · [LinkedIn](https://www.linkedin.com/in/tharusha-n/) · [X (@NuwansaraT)](https://x.com/NuwansaraT) · [Medium](https://medium.com/@nuwansarat) · [DEV.to](https://dev.to/faultlessai) · [Patreon](https://www.patreon.com/NuwansaraT) · [Substack](https://faultlessai.substack.com/) · [Zip Solutions](https://zipsolutions.lk/)
+[Official Entity Home](https://nuwansaratharusha.github.io/) · [LinkedIn](https://www.linkedin.com/in/tharusha-n/) · [X (@NuwansaraT)](https://x.com/NuwansaraT) · [Medium](https://medium.com/@nuwansarat) · [DEV.to](https://dev.to/faultlessai) · [Patreon](https://www.patreon.com/NuwansaraT) · [Substack](https://faultlessai.substack.com/) · [Zip Solutions](https://zipsolutions.co/)
